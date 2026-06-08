@@ -1,0 +1,27 @@
+[
+    {
+        "test": "AI Failure",
+        "status": "FAILED: AI Model Service Unavailable",
+        "timestamp": "2026-06-08 20:36:35.374981"
+    },
+    {
+        "test": "Network Failure",
+        "status": "PASSED",
+        "timestamp": "2026-06-08 20:36:35.626647"
+    },
+    {
+        "test": "DB Crash",
+        "status": "PASSED",
+        "timestamp": "2026-06-08 20:36:35.633965"
+    },
+    {
+        "test": "Queue Overload",
+        "status": "PASSED",
+        "timestamp": "2026-06-08 20:36:35.633965"
+    },
+    {
+        "test": "Cascading Failure",
+        "status": "PASSED",
+        "timestamp": "2026-06-08 20:36:35.636315"
+    }
+]
